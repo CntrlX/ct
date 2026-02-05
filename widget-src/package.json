@@ -1,0 +1,21 @@
+{
+  "name": "widget-src",
+  "version": "1.0.0",
+  "description": "",
+  "main": "vite.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.3",
+    "preact": "^10.28.3",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.4"
+  }
+}

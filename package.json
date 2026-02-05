@@ -1,0 +1,29 @@
+{
+  "name": "ct",
+  "version": "1.0.0",
+  "main": "web/index.js",
+  "license": "UNLICENSED",
+  "scripts": {
+    "shopify": "shopify",
+    "build": "shopify app build",
+    "dev": "shopify app dev",
+    "info": "shopify app info",
+    "generate": "shopify app generate",
+    "deploy": "shopify app deploy"
+  },
+  "dependencies": {
+    "@shopify/cli": "3.90.0"
+  },
+  "author": "cntrlx",
+  "private": true,
+  "workspaces": [
+    "extensions/*",
+    "web",
+    "web/frontend"
+  ],
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.3",
+    "preact": "^10.28.3",
+    "vite": "^7.3.1"
+  }
+}
